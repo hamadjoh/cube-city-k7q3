@@ -1,0 +1,12 @@
+{
+  "name": "مدينة المطاعم المكعبة",
+  "short_name": "مدينة المطاعم",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fdf6ea",
+  "theme_color": "#5bc0be",
+  "icons": [{ "src": "assets/arwa-bunny.jpg", "sizes": "640x640", "type": "image/jpeg" }]
+}
